@@ -500,6 +500,7 @@ a:hover { color: var(--rasp-dark); }
   margin-top: 0.6rem;
 }
 @media (min-width: 921px) {
+  .hero-cta { margin-top: 1.4rem; }
   .hero-cta .btn { padding: 1.02rem 2.05rem; font-size: 0.97rem; }
 }
 
