@@ -47,10 +47,7 @@ function Home() {
           <h1 className="reveal">
             Baking custom, <em className="swash">homemade desserts.</em>
           </h1>
-          <p className="lede reveal reveal--d1">
-            Cupcakes, cakes, macarons, and more made with care.
-          </p>
-          <div className="hero-cta reveal reveal--d2">
+          <div className="hero-cta reveal reveal--d1">
             <a
               href="#order"
               onClick={scrollTo("order")}
